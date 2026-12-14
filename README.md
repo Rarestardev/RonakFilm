@@ -18,6 +18,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Rarestardev/RonakFilm/wiki">Wiki</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="https://github.com/Rarestardev/RonakFilm/releases">Releases</a>
 </p>
@@ -214,6 +215,7 @@ RonakFilm is developed and maintained by **Ertebat Gostaran Ronak Company**.
 - [Ronak Film for Android TV on Cafe Bazaar](https://cafebazaar.ir/app/com.ronak.ronakfilm.tv)
 - Netstore — coming soon
 - [Official website](https://ronakfilm.com)
+- [Wiki](https://github.com/Rarestardev/RonakFilm/wiki)
 - [Changelog](CHANGELOG.md)
 - [Releases](https://github.com/Rarestardev/RonakFilm/releases)
 
