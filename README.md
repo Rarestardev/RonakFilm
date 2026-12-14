@@ -1,158 +1,192 @@
-# Ronak Film 🎬
+# RonakFilm
 
-**Ronak Film** is a modern, high-performance Video on Demand (VOD) application built for the Android platform (Mobile & Android TV). It provides a seamless streaming experience with clean architecture, modern UI components, and robust integration with local Iranian app stores and payment gateways.
+<p align="center">
+  <strong>A video-on-demand experience for Android Mobile and Android TV</strong><br/>
+  Built and published by <strong>Ertebat Gostaran Ronak Company</strong>
+</p>
 
----
+<p align="center">
+  <a href="https://ronakfilm.com">Official Website</a> ·
+  <a href="https://cafebazaar.ir/app/com.ronak.ronakfilm">Cafe Bazaar</a> ·
+  <a href="https://myket.ir/app/com.ronak.ronakfilm">Myket</a>
+</p>
 
-## 🔗 دانلود و لینک‌های رسمی (Download & Links)
+<p align="center">
+  ![Kotlin](https://img.shields.io/badge/Kotlin-Android-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+  ![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+  ![Android TV](https://img.shields.io/badge/Platform-Android%20TV-3DDC84?style=flat-square&logo=android&logoColor=white)
+  ![Media3](https://img.shields.io/badge/Media-Android%20Media3-FF6F00?style=flat-square&logo=android&logoColor=white)
+  ![Status](https://img.shields.io/badge/Status-Published-success?style=flat-square)
+  ![License](https://img.shields.io/badge/License-Proprietary-lightgrey?style=flat-square)
+</p>
 
-<div align="center">
+RonakFilm is a video-on-demand (VOD) product for watching movies and series on Android phones, tablets, and Android TV devices. The product is developed by **Ertebat Gostaran Ronak Company** and has been published for users through **Cafe Bazaar** and **Myket**.
 
-[![Website](https://img.shields.io/badge/Website-Official_Site-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ronakfilm.com)
-[![Cafe Bazaar](https://img.shields.io/badge/Cafe_Bazaar-Download-119143?style=for-the-badge&logo=android&logoColor=white)](https://cafebazaar.ir/app/com.ronak.ronakfilm)
-[![Myket](https://img.shields.io/badge/Myket-Download-0083CA?style=for-the-badge&logo=googleplay&logoColor=white)](https://myket.ir/app/com.ronak.ronakfilm)
-
-</div>
-
----
-
-## 🌐 Tech Badges
-
-<div align="center">
-
-![Kotlin](https://img.shields.io/badge/Kotlin-2.0.20-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-Material_3-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Android TV](https://img.shields.io/badge/Android_TV-Supported-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Media3 ExoPlayer](https://img.shields.io/badge/Media3-ExoPlayer-FF6F00?style=flat-square&logo=youtube&logoColor=white)
-![Clean Architecture](https://img.shields.io/badge/Architecture-Clean_%2B_Multi--Module-00C853?style=flat-square)
-
-</div>
+This repository is a **public portfolio and project overview**. The production source code is maintained in the company's private, self-hosted GitLab environment and is intentionally not included here.
 
 ---
 
-<img src="1.jpg" width="150" /> <img src="2.jpg" width="150" /> <img src="3.jpg" width="150" /> 
-<img src="4.jpg" width="150" /> <img src="5.jpg" width="150" />
+## Product at a glance
 
+- **Product:** RonakFilm
+- **Category:** Video on Demand (VOD) / Media Streaming
+- **Platforms:** Android Mobile and Android TV
+- **Distribution:** Cafe Bazaar and Myket
+- **Website:** [ronakfilm.com](https://ronakfilm.com)
+- **Product company:** Ertebat Gostaran Ronak Company
+- **Source availability:** Private company repository; not included in this GitHub project
 
----
+## Screenshots
 
-## 🚀 Key Features
+The following screenshots provide a visual overview of the published application.
 
-- **Multi-Platform Support**: Tailored experiences for Mobile and **Android TV** devices with D-pad navigation support.
-- **YouTube-Style Quality Manager**: Advanced video quality selection (Auto, High Quality, Data Saver, and custom HLS resolutions).
-- **High-Quality Streaming**: Integrated with **Android Media3 (ExoPlayer)** for smooth HLS and DASH video playback.
-- **Video Sequences & Recovery**: Operator banners, Next Episode auto-play, Skip Credits, and automatic network loss recovery overlay.
-- **Rewards & Loyalty System**: Daily rewards, coin inventory, Lucky Wheel with server-driven win determination, and shopping history.
-- **Dynamic UI**: Built entirely with **Jetpack Compose** following **Material 3** design guidelines.
-- **Multi-Store Support**: Specialized build flavors for **Cafe Bazaar**, **Myket**, and direct integration via **Zarinpal**.
-- **Kids Mode**: Dedicated interface and module for children's content (`:kids` and `:kids-tv`).
-- **Advanced Search & Custom TV Keyboard**: Real-time search with filtering capabilities and custom TV remote-friendly keyboard.
-- **Offline Capabilities**: Local caching using **Room Database** for a smooth offline-to-online transition.
+<p align="center">
+  <img src="1.jpg" width="160" alt="RonakFilm application screenshot 1"/>
+  <img src="2.jpg" width="160" alt="RonakFilm application screenshot 2"/>
+  <img src="3.jpg" width="160" alt="RonakFilm application screenshot 3"/>
+  <img src="4.jpg" width="160" alt="RonakFilm application screenshot 4"/>
+  <img src="5.jpg" width="160" alt="RonakFilm application screenshot 5"/>
+</p>
 
----
+## Main capabilities
 
-## 🏗 Project Architecture & Multi-Module Setup
+### Streaming and playback
+- Video playback powered by **Android Media3 / ExoPlayer**.
+- Streaming support for HLS and DASH content.
+- Video quality selection, including automatic quality and available resolutions.
+- Audio-track and subtitle selection and customization.
+- Playback continuity features such as next-episode playback and skip-intro/credits experiences.
+- Playback and network-state handling designed for real-world streaming conditions.
 
-The project follows **Clean Architecture** principles and is structured into multiple modules for optimal scalability:
+### Discovery and user experience
+- Content discovery, search, and filtering.
+- Dedicated experiences for Android phones and Android TV.
+- Remote-control and D-pad-friendly navigation on TV.
+- Compose-based interfaces with Material Design components.
+- Notifications and user engagement features.
 
+### Personalization and family experience
+- Dedicated Kids experiences for mobile and TV.
+- Child-oriented content access and parental-control related features.
+- Watch-related tools and personalized content interactions.
+
+### Engagement and monetization
+- Rewards and coin-related experiences.
+- In-app purchase integrations for supported distribution channels.
+- Advertising integration where enabled by the product configuration.
+
+> Feature availability may vary by app variant, distribution channel, account, and backend configuration.
+
+## Android applications
+
+RonakFilm is delivered through multiple Android client experiences:
+
+| Client | Platform | Purpose |
+|---|---|---|
+| RonakFilm Mobile | Android phones and tablets | Main VOD experience |
+| RonakFilm TV | Android TV | TV-focused browsing and playback |
+| RonakFilm Kids | Android phones and tablets | Kids-focused experience |
+| RonakFilm Kids TV | Android TV | Kids-focused TV experience |
+
+## Technical overview
+
+The Android clients are built around a shared foundation and platform-specific application experiences.
+
+```mermaid
+flowchart TB
+    User[Viewer]
+    subgraph Clients[Android Applications]
+        Mobile[RonakFilm Mobile]
+        TV[RonakFilm TV]
+        Kids[RonakFilm Kids]
+        KidsTV[RonakFilm Kids TV]
+    end
+
+    subgraph Shared[Shared Android Foundation]
+        UI[Jetpack Compose UI]
+        Domain[Application and Domain Logic]
+        Data[Repositories and Data Sources]
+        Media[Media3 Playback]
+        Local[Local Persistence and Preferences]
+    end
+
+    Services[RonakFilm Platform Services]
+
+    User --> Clients
+    Clients --> UI
+    UI --> Domain
+    Domain --> Data
+    Domain --> Media
+    Domain --> Local
+    Data <--> Services
 ```
-ronak_film/
-├── :core       # Shared domain logic, repositories, networking, database, themes & dimensions
-├── :app        # Main Mobile application
-├── :tv         # Main Android TV application
-├── :kids       # Kids Mobile application
-└── :kids-tv    # Kids Android TV application
-```
 
-- **`:core`**: Shared utilities, base activities (`BaseActivity`), networking configurations (Retrofit/Kotlinx Serialization), database, logging, and common ViewModels.
-- **`data`**: Implementation of repositories, remote API services, and local data sources.
-- **`domain`**: Business logic, use cases, and repository interfaces.
-- **`presentation`**: Feature-specific UI components, screen layouts, and themes.
+*This is a high-level product view for portfolio purposes, not an exact source-code or deployment diagram.*
 
----
+### Technology stack
 
-## 🛠 Tech Stack & Libraries
+| Area | Technologies |
+|---|---|
+| Language | Kotlin, Java |
+| UI | Jetpack Compose, Material 3 |
+| Android platforms | Android Mobile, Android TV |
+| Media playback | AndroidX Media3 / ExoPlayer |
+| Architecture | MVVM, Clean Architecture principles, multi-module organization |
+| Dependency injection | Hilt |
+| Asynchronous work | Kotlin Coroutines, Flow |
+| Networking | Retrofit, OkHttp, Kotlinx Serialization |
+| Local data | Room, DataStore |
+| Image loading | Coil |
+| Background and messaging | WorkManager, Firebase Cloud Messaging |
+| Content loading | Paging 3 |
+| Monetization integrations | Poolakey, Myket billing integration, Adivery |
 
-### Core & UI
-- **Kotlin**: Primary programming language.
-- **Jetpack Compose**: Declarative UI toolkit with Material 3 design system.
-- **Coil**: Image and thumbnail loading with custom state handlers.
-- **Konfetti & Shimmer**: Enhanced UI animations and skeleton loading.
+## My contribution
 
-### Architecture & DI
-- **Clean Architecture + MVVM**: Clear separation of concerns.
-- **Hilt (Dagger)**: Dependency injection across all sub-modules.
-- **Coroutines & Flow**: Asynchronous streams and reactive state handling.
+I contributed to the Android development of RonakFilm as part of the engineering team at **Ertebat Gostaran Ronak Company**.
 
-### Data & Networking
-- **Retrofit & OkHttp**: Type-safe HTTP client.
-- **Kotlinx Serialization**: JSON parsing and serialization.
-- **Room Database**: SQLite object mapping for offline persistence.
-- **DataStore**: Modern key-value storage.
-- **Paging 3**: Paginated data loading.
+My work has focused on Android application development across mobile and Android TV experiences, including:
 
-### Media & Services
-- **Android Media3 (ExoPlayer)**: Modern video playback engine.
-- **Firebase FCM**: Cloud messaging and push notifications.
-- **Poolakey (Cafe Bazaar)**: In-app billing client integration.
-- **Adivery (Yektanet)**: Monetization and ad integration SDK.
+- Building and maintaining Android features with Kotlin and Jetpack Compose.
+- Implementing and improving media playback experiences with Media3 / ExoPlayer.
+- Working with shared modules and reusable application components.
+- Integrating local persistence, networking, asynchronous data streams, and Android platform APIs.
+- Supporting different application variants and distribution requirements.
+- Improving usability for both touch-based mobile interfaces and remote-controlled TV interfaces.
 
----
+The product is a team effort. Backend services, infrastructure, product decisions, and other parts of the platform involve additional members of the company.
 
-## ⚙️ Development & Build
+## Project team
 
-### Build Flavors
-The project utilizes Gradle flavors for distribution channels:
-- `cafebazaar`: Integrated with Bazaar's In-App Billing (Poolakey).
-- `myket`: Integrated with Myket Billing Client.
-- `zarinpal`: Direct payment gateway integration via Zarinpal.
+RonakFilm is developed and maintained by **Ertebat Gostaran Ronak Company**.
 
-### Environment Setup
-To build the project locally, configure the following keys in `local.properties`:
-```properties
-API_TOKEN=your_api_token
-MY_API_ADDRESS=your_api_base_url
-BAZAR_RSA_TOKEN=your_bazaar_rsa_key
-MYKET_RSA_TOKEN=your_myket_rsa_key
-ADIVERY_APP_ID=your_adivery_app_id
-```
+- **Android development:** Android engineering team
+- **Backend:** [Sajjad Khalafi](https://github.com/SajjadKhalafi)
+- **DevOps:** [muerfox](https://github.com/muerfox)
 
----
+## Download
 
-## 🤝 Project Collaborators
+- [Download RonakFilm from Cafe Bazaar](https://cafebazaar.ir/app/com.ronak.ronakfilm)
+- [Download RonakFilm from Myket](https://myket.ir/app/com.ronak.ronakfilm)
+- [Official website](https://ronakfilm.com)
 
-Meet the team behind **RonakFilm**, developed by **Ertebat Gostaran Ronak Company**.
+## Repository scope
 
-### ⚙️ Backend Developer
-**[Sajjad Khalafi](https://github.com/SajjadKhalafi)** · [@SajjadKhalafi](https://github.com/SajjadKhalafi)
+This GitHub repository is intended to document the product and demonstrate the Android engineering work in a public portfolio.
 
-Responsible for backend development and API services.
+It does **not** contain the production application source code, private backend implementation, credentials, signing files, internal APIs, or company infrastructure configuration. Those materials remain in the company's private development environment.
 
-### 🚀 DevOps Engineer
-**[muerfox](https://github.com/muerfox)** · [@muerfox](https://github.com/muerfox)
+This repository is not an open-source release, and contributions or pull requests are not currently accepted.
 
-Responsible for infrastructure, deployment, and DevOps operations.
+## Ownership and license
+
+RonakFilm is a product of **Ertebat Gostaran Ronak Company**. The project name, product identity, application materials, and company-owned intellectual property remain the property of their respective rights holders.
+
+The contents of this repository are provided under the proprietary terms in [LICENSE](./LICENSE). Third-party libraries, SDKs, trademarks, and other materials remain subject to their own respective licenses and terms.
 
 ---
 
 <p align="center">
-  <i>Building and delivering RonakFilm together.</i>
+  <strong>RonakFilm</strong><br/>
+  <sub>Developed by Ertebat Gostaran Ronak Company · Android engineering contribution by the RonakFilm team</sub>
 </p>
-
----
-
-## 📄 License & Ownership (لایسنس و مالکیت معنوی)
-
-تمامی حقوق مادی و معنوی این پروژه متعلق به **شرکت ارتباط گستران روناک** می‌باشد.
-
-Copyright © 2026 **Ertebat Gostaran Ronak Co.** All rights reserved.
-
-This software and associated documentation files are proprietary and confidential. Unauthorized copying, distribution, or modification of this file, via any medium, is strictly prohibited.
-
----
-
-<div align="center">
-
-**توسعه داده شده توسط تیم فنی شرکت ارتباط گستران روناک**
-
-</div>
