@@ -1,65 +1,60 @@
-# RonakFilm Proprietary License
+# RonakFilm — Proprietary Portfolio Materials License
 
-**Copyright (c) 2026 Ertebat Gostaran Ronak Company. All Rights Reserved.**
+**Copyright © 2026 Ertebat Gostaran Ronak Company. All rights reserved.**
 
-Project: RonakFilm
-Repository: Ronak Local Gitlab
+Project: RonakFilm  
+Repository: https://github.com/Rarestardev/RonakFilm
 
 ## 1. Ownership
 
-The RonakFilm project, including its source code, application architecture, software components developed specifically for the project, documentation, designs, branding, and other original materials, is the property of **Ertebat Gostaran Ronak Company** ("the Company"), except for third-party components governed by their respective licenses.
+RonakFilm is a product developed by **Ertebat Gostaran Ronak Company** (the "Company").
 
-## 2. Restrictions
+All rights, title, and interest in the Company-owned materials made available in this repository—including project documentation, screenshots, product descriptions, visual materials, branding, logos, and other original content—belong to the Company or their respective rights holders.
 
-Unless expressly authorized in writing by the Company, no person or entity may:
+The production application source code is maintained separately in the Company's private development environment and is not included in this repository.
 
-- Copy, reproduce, or redistribute the project's source code or substantial portions thereof.
-- Modify, adapt, translate, or create derivative works based on the project.
-- Use the project or its proprietary components for commercial purposes.
-- Publish, sublicense, sell, rent, or otherwise distribute the project or derivative works.
-- Remove, alter, or obscure copyright notices, proprietary notices, or attribution information.
-- Use the Company's name, trademarks, logos, or branding without prior written permission.
+This notice does not claim ownership of third-party software, libraries, SDKs, trademarks, or other materials. Those remain the property of their respective owners and are governed by their own terms.
 
-## 3. Limited Permission
+## 2. No Open-Source License
 
-Access to this repository is provided for viewing and evaluation purposes only, subject to applicable law and the terms of service of the hosting platform.
+This repository is **not an open-source software release**. No permission is granted by this document to use the RonakFilm name, brand, screenshots, documentation, or other Company-owned materials as part of another product or project.
 
-No license or other right to use, copy, modify, distribute, or commercially exploit the project's proprietary materials is granted by making this repository publicly accessible.
+In particular, unless the Company has given prior written permission, you may not:
 
-Any additional permission must be expressly granted in writing by the Company or its duly authorized representative.
+- Reproduce, republish, distribute, or commercially exploit the Company-owned materials in this repository.
+- Modify, adapt, translate, or create derivative materials from those materials for public or commercial use.
+- Use the RonakFilm name, logos, visual identity, or Company trademarks in a way that suggests endorsement, affiliation, or authorization.
+- Remove or alter copyright, ownership, or attribution notices.
+- Present the Company's materials or product as your own work.
 
-## 4. Third-Party Components
+## 3. Limited Viewing
 
-This license does not supersede the terms of any third-party software, libraries, frameworks, assets, or other materials incorporated into the project.
+The repository is made publicly visible for portfolio, product-information, and evaluation purposes.
 
-Such components remain subject to their respective licenses. Nothing in this document transfers ownership of third-party intellectual property to the Company.
+Viewing the repository does not grant a license or other right to reproduce, modify, distribute, sublicense, sell, or commercially use the Company-owned materials.
 
-## 5. Intellectual Property
+Any permission beyond viewing must be obtained in writing from the Company or a duly authorized representative.
 
-All rights not expressly granted in writing are reserved by the Company or the respective rights holders.
+## 4. Third-Party Materials
 
-Nothing in this license grants permission to use the Company's trademarks, service marks, trade names, or branding.
+Some names, logos, technologies, and product references may belong to third parties. Their appearance in this repository is for identification and informational purposes only and does not imply ownership by the Company or endorsement by those third parties.
 
-## 6. Disclaimer of Warranty
+Third-party components remain subject to their own licenses and terms. This document does not replace or override those terms.
 
-To the maximum extent permitted by applicable law, the project is provided "AS IS" and "AS AVAILABLE", without warranties of any kind, express or implied, including warranties of merchantability, fitness for a particular purpose, and non-infringement.
+## 5. No Warranty
 
-## 7. Limitation of Liability
+To the maximum extent permitted by applicable law, the materials in this repository are provided "AS IS", without warranties of any kind, express or implied.
 
-To the maximum extent permitted by applicable law, the Company and the relevant rights holders shall not be liable for any claims, damages, losses, or other liabilities arising from the access to or use of the project, except where such liability cannot lawfully be excluded.
+## 6. Limitation of Liability
 
-## 8. Termination
+To the maximum extent permitted by applicable law, the Company and the relevant rights holders shall not be liable for claims or damages arising from access to or use of these materials, except where such liability cannot lawfully be excluded.
 
-Any permission granted under a separate written agreement may be terminated in accordance with that agreement and applicable law.
+## 7. Permissions and Contact
 
-Unauthorized use of the project's proprietary materials may result in legal action or other remedies available under applicable law.
+For written permission to reproduce, use, adapt, or commercially exploit Company-owned materials, contact **Ertebat Gostaran Ronak Company** through its officially published contact channels.
 
-## 9. Governing Law
+## 8. Rights Reserved
 
-This license shall be interpreted in accordance with applicable law. The determination of the governing law and competent jurisdiction shall be subject to the applicable legal framework and any relevant written agreement.
-
-## 10. Contact and Authorization
-
-Requests for licensing, commercial use, redistribution, modification, or other permissions must be directed to Ertebat Gostaran Ronak Company through its officially authorized representatives.
+All rights not expressly granted in writing are reserved by Ertebat Gostaran Ronak Company or the respective rights holders.
 
 **All Rights Reserved.**
