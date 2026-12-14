@@ -41,11 +41,13 @@ This repository is a **public portfolio and project overview**. The production s
 The following screenshots provide a visual overview of the published application.
 
 <p align="center">
-  <img src="1.jpg" width="160" alt="RonakFilm application screenshot 1"/>
-  <img src="2.jpg" width="160" alt="RonakFilm application screenshot 2"/>
-  <img src="3.jpg" width="160" alt="RonakFilm application screenshot 3"/>
-  <img src="4.jpg" width="160" alt="RonakFilm application screenshot 4"/>
-  <img src="5.jpg" width="160" alt="RonakFilm application screenshot 5"/>
+  <img src="home.jpg" width="160" alt="RonakFilm home page"/>
+  <img src="details.jpg" width="160" alt="RonakFilm media details"/>
+  <img src="episodes.jpg" width="160" alt="RonakFilm series episodes"/>
+  <img src="genres.jpg" width="160" alt="RonakFilm genres"/>
+  <img src="collections.jpg" width="160" alt="RonakFilm curated collections"/>
+  <img src="lucky-wheel.jpg" width="160" alt="RonakFilm daily lucky wheel"/>
+  <img src="profile.jpg" width="160" alt="RonakFilm profile"/>
 </p>
 
 ## Main capabilities
