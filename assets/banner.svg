@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Ronak Film</title>
+  <desc id="bannerDesc">روناک فیلم، خانه سینمایی شما. Android and Android TV streaming apps.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#24122e"/>
+      <stop offset="46%" stop-color="#120814"/>
+      <stop offset="100%" stop-color="#0c1522"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#f5c418" stop-opacity="0.22"/>
+      <stop offset="34%" stop-color="#78246e" stop-opacity="0.28"/>
+      <stop offset="72%" stop-color="#120814" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="50%" cy="48%" r="72%">
+      <stop offset="42%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.58"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5c518" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#f5c518"/>
+      <stop offset="50%" stop-color="#ffe7a3"/>
+      <stop offset="80%" stop-color="#f5c518"/>
+      <stop offset="100%" stop-color="#f5c518" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" fill="#07060c"/>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#glow)"/>
+  <rect width="1280" height="360" fill="url(#vignette)"/>
+  <rect x="22" y="22" width="1236" height="316" rx="16" fill="none" stroke="#e8b840" stroke-opacity="0.62" stroke-width="1.5"/>
+  <g fill="#f5c518" fill-opacity="0.55">
+    <rect x="40" y="58" width="8" height="10" rx="1.5"/>
+    <rect x="40" y="94" width="8" height="10" rx="1.5"/>
+    <rect x="40" y="130" width="8" height="10" rx="1.5"/>
+    <rect x="40" y="166" width="8" height="10" rx="1.5"/>
+    <rect x="40" y="202" width="8" height="10" rx="1.5"/>
+    <rect x="40" y="238" width="8" height="10" rx="1.5"/>
+    <rect x="40" y="274" width="8" height="10" rx="1.5"/>
+    <rect x="1232" y="58" width="8" height="10" rx="1.5"/>
+    <rect x="1232" y="94" width="8" height="10" rx="1.5"/>
+    <rect x="1232" y="130" width="8" height="10" rx="1.5"/>
+    <rect x="1232" y="166" width="8" height="10" rx="1.5"/>
+    <rect x="1232" y="202" width="8" height="10" rx="1.5"/>
+    <rect x="1232" y="238" width="8" height="10" rx="1.5"/>
+    <rect x="1232" y="274" width="8" height="10" rx="1.5"/>
+  </g>
+  <text x="640" y="148" text-anchor="middle" fill="#f7f4ee" font-family="'Noto Sans Display', Inter, 'Segoe UI', sans-serif" font-size="64" font-weight="700" letter-spacing="2.6">Ronak Film</text>
+  <rect x="546" y="172" width="188" height="2" fill="url(#rule)"/>
+  <text x="640" y="220" text-anchor="middle" xml:lang="fa" fill="#f6f1e6" font-family="Vazirmatn, 'Noto Naskh Arabic', 'Noto Sans Arabic', Tahoma, sans-serif" font-size="28" font-weight="500" style="direction: rtl; unicode-bidi: plaintext;">«روناک فیلم، خانه سینمایی شما»</text>
+  <text x="640" y="262" text-anchor="middle" fill="#d4cdc2" font-family="Inter, 'Noto Sans', 'Segoe UI', sans-serif" font-size="16" font-weight="500" letter-spacing="1.8">Android &amp; Android TV streaming apps</text>
+</svg>

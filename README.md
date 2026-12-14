@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Ronak Film — روناک فیلم، خانه سینمایی شما. Android and Android TV streaming apps.">
+</p>
+
 # RonakFilm
 
 <p align="center">
