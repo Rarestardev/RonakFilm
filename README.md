@@ -44,27 +44,27 @@ The following screenshots provide a visual overview of the published application
 ### Mobile
 
 <p align="center">
-  <img src="home.jpg" width="160" alt="RonakFilm home page"/>
-  <img src="details.jpg" width="160" alt="RonakFilm media details"/>
-  <img src="episodes.jpg" width="160" alt="RonakFilm series episodes"/>
-  <img src="genres.jpg" width="160" alt="RonakFilm genres"/>
-  <img src="collections.jpg" width="160" alt="RonakFilm curated collections"/>
-  <img src="lucky-wheel.jpg" width="160" alt="RonakFilm daily lucky wheel"/>
-  <img src="profile.jpg" width="160" alt="RonakFilm profile"/>
+  <img src="screenshots/mobile/home.jpg" width="160" alt="RonakFilm home page"/>
+  <img src="screenshots/mobile/details.jpg" width="160" alt="RonakFilm media details"/>
+  <img src="screenshots/mobile/episodes.jpg" width="160" alt="RonakFilm series episodes"/>
+  <img src="screenshots/mobile/genres.jpg" width="160" alt="RonakFilm genres"/>
+  <img src="screenshots/mobile/collections.jpg" width="160" alt="RonakFilm curated collections"/>
+  <img src="screenshots/mobile/lucky-wheel.jpg" width="160" alt="RonakFilm daily lucky wheel"/>
+  <img src="screenshots/mobile/profile.jpg" width="160" alt="RonakFilm profile"/>
 </p>
 
 ### Android TV
 
 <p align="center">
-  <img src="tv-home.png" width="400" alt="RonakFilm Android TV home"/>
-  <img src="tv-details.png" width="400" alt="RonakFilm Android TV media details"/>
+  <img src="screenshots/tv/tv-home.png" width="400" alt="RonakFilm Android TV home"/>
+  <img src="screenshots/tv/tv-details.png" width="400" alt="RonakFilm Android TV media details"/>
 </p>
 <p align="center">
-  <img src="tv-episodes.png" width="400" alt="RonakFilm Android TV episodes"/>
-  <img src="tv-categories.png" width="400" alt="RonakFilm Android TV categories"/>
+  <img src="screenshots/tv/tv-episodes.png" width="400" alt="RonakFilm Android TV episodes"/>
+  <img src="screenshots/tv/tv-categories.png" width="400" alt="RonakFilm Android TV categories"/>
 </p>
 <p align="center">
-  <img src="tv-search.png" width="400" alt="RonakFilm Android TV search"/>
+  <img src="screenshots/tv/tv-search.png" width="400" alt="RonakFilm Android TV search"/>
 </p>
 
 ## Main capabilities
