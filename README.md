@@ -41,6 +41,8 @@ This repository is a **public portfolio and project overview**. The production s
 
 The following screenshots provide a visual overview of the published application.
 
+### Mobile
+
 <p align="center">
   <img src="home.jpg" width="160" alt="RonakFilm home page"/>
   <img src="details.jpg" width="160" alt="RonakFilm media details"/>
@@ -49,6 +51,20 @@ The following screenshots provide a visual overview of the published application
   <img src="collections.jpg" width="160" alt="RonakFilm curated collections"/>
   <img src="lucky-wheel.jpg" width="160" alt="RonakFilm daily lucky wheel"/>
   <img src="profile.jpg" width="160" alt="RonakFilm profile"/>
+</p>
+
+### Android TV
+
+<p align="center">
+  <img src="tv-home.png" width="400" alt="RonakFilm Android TV home"/>
+  <img src="tv-details.png" width="400" alt="RonakFilm Android TV media details"/>
+</p>
+<p align="center">
+  <img src="tv-episodes.png" width="400" alt="RonakFilm Android TV episodes"/>
+  <img src="tv-categories.png" width="400" alt="RonakFilm Android TV categories"/>
+</p>
+<p align="center">
+  <img src="tv-search.png" width="400" alt="RonakFilm Android TV search"/>
 </p>
 
 ## Main capabilities
