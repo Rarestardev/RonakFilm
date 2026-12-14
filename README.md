@@ -12,7 +12,14 @@
 <p align="center">
   <a href="https://ronakfilm.com">Official Website</a> ·
   <a href="https://cafebazaar.ir/app/com.ronak.ronakfilm">Cafe Bazaar</a> ·
-  <a href="https://myket.ir/app/com.ronak.ronakfilm">Myket</a>
+  <a href="https://myket.ir/app/com.ronak.ronakfilm">Myket</a> ·
+  <a href="https://cafebazaar.ir/app/com.ronak.ronakfilm.tv">Android TV on Cafe Bazaar</a> ·
+  Netstore (coming soon)
+</p>
+
+<p align="center">
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="https://github.com/Rarestardev/RonakFilm/releases">Releases</a>
 </p>
 
 <p align="center">
@@ -25,7 +32,17 @@
   <img src="https://img.shields.io/badge/License-Proprietary-lightgrey?style=flat-square" alt="Proprietary license" />
 </p>
 
-RonakFilm is a video-on-demand (VOD) product for watching movies and series on Android phones, tablets, and Android TV devices. The product is developed by **Ertebat Gostaran Ronak Company** and has been published for users through **Cafe Bazaar** and **Myket**.
+## معرفی کوتاه
+
+<div dir="rtl">
+
+روناک فیلم برنامه‌ای برای تماشای فیلم و سریال روی گوشی، تبلت و اندروید تی‌وی است. شرکت ارتباط گستران روناک آن را ساخته است. نسخهٔ موبایل در کافه‌بازار و مایکت منتشر شده و نسخهٔ اندروید تی‌وی در کافه‌بازار در دسترس است. انتشار در نت‌استور به‌زودی انجام می‌شود.
+
+این مخزن فقط برای معرفی محصول است و کد منبع برنامه در آن نیست.
+
+</div>
+
+RonakFilm is a video-on-demand (VOD) product for watching movies and series on Android phones, tablets, and Android TV devices. The product is developed by **Ertebat Gostaran Ronak Company**. The mobile app is published on **Cafe Bazaar** and **Myket**, and the Android TV app is published on **Cafe Bazaar**. **Netstore** distribution is coming soon.
 
 This repository is a **public portfolio and project overview**. The production source code is maintained in the company's private, self-hosted GitLab environment and is intentionally not included here.
 
@@ -36,7 +53,7 @@ This repository is a **public portfolio and project overview**. The production s
 - **Product:** RonakFilm
 - **Category:** Video on Demand (VOD) / Media Streaming
 - **Platforms:** Android Mobile and Android TV
-- **Distribution:** Cafe Bazaar and Myket
+- **Distribution:** Cafe Bazaar and Myket for mobile; Cafe Bazaar for Android TV; Netstore coming soon
 - **Website:** [ronakfilm.com](https://ronakfilm.com)
 - **Product company:** Ertebat Gostaran Ronak Company
 - **Source availability:** Private company repository; not included in this GitHub project
@@ -166,32 +183,39 @@ flowchart TB
 
 ## My contribution
 
-I contributed to the Android development of RonakFilm as part of the engineering team at **Ertebat Gostaran Ronak Company**.
+**[Soheyl Darzi](https://github.com/Rarestardev)** ([LinkedIn](https://www.linkedin.com/in/soheyl-darzi-707238274)) is the Android developer of the Ronak Film mobile and Android TV apps at **Ertebat Gostaran Ronak Company**.
 
-My work has focused on Android application development across mobile and Android TV experiences, including:
+His work on these apps includes:
 
-- Building and maintaining Android features with Kotlin and Jetpack Compose.
-- Implementing and improving media playback experiences with Media3 / ExoPlayer.
-- Working with shared modules and reusable application components.
-- Integrating local persistence, networking, asynchronous data streams, and Android platform APIs.
-- Supporting different application variants and distribution requirements.
-- Improving usability for both touch-based mobile interfaces and remote-controlled TV interfaces.
+- Jetpack Compose UI for mobile and TV
+- Media3/ExoPlayer video playback
+- Netstore single sign-on login on Android TV
+- Trailer reels on mobile and TV
+- Performance work, including a Baseline Profile and faster Continue Watching refresh
+- In-app update downloads and offline downloads, built on his open-source library [TurboDownloader](https://github.com/Rarestardev/TurboDownloader)
+- Loading skeletons on TV
 
-The product is a team effort. Backend services, infrastructure, product decisions, and other parts of the platform involve additional members of the company.
+The product is a team effort. Backend services, infrastructure, and other parts of the platform involve additional members of the company.
 
 ## Project team
 
 RonakFilm is developed and maintained by **Ertebat Gostaran Ronak Company**.
 
-- **Android development:** Android engineering team
-- **Backend:** [Sajjad Khalafi](https://github.com/SajjadKhalafi)
-- **DevOps:** [muerfox](https://github.com/muerfox)
+| Area | Contributor |
+|---|---|
+| Android | **[Soheyl Darzi](https://github.com/Rarestardev)** · [LinkedIn](https://www.linkedin.com/in/soheyl-darzi-707238274) |
+| Backend | [Sajjad Khalafi](https://github.com/SajjadKhalafi) |
+| DevOps | [muerfox](https://github.com/muerfox) |
 
 ## Download
 
-- [Download RonakFilm from Cafe Bazaar](https://cafebazaar.ir/app/com.ronak.ronakfilm)
-- [Download RonakFilm from Myket](https://myket.ir/app/com.ronak.ronakfilm)
+- [Ronak Film for Android on Cafe Bazaar](https://cafebazaar.ir/app/com.ronak.ronakfilm)
+- [Ronak Film for Android on Myket](https://myket.ir/app/com.ronak.ronakfilm)
+- [Ronak Film for Android TV on Cafe Bazaar](https://cafebazaar.ir/app/com.ronak.ronakfilm.tv)
+- Netstore — coming soon
 - [Official website](https://ronakfilm.com)
+- [Changelog](CHANGELOG.md)
+- [Releases](https://github.com/Rarestardev/RonakFilm/releases)
 
 ## Repository scope
 
@@ -211,5 +235,5 @@ The contents of this repository are provided under the proprietary terms in [LIC
 
 <p align="center">
   <strong>RonakFilm</strong><br/>
-  <sub>Developed by Ertebat Gostaran Ronak Company · Android engineering contribution by the RonakFilm team</sub>
+  <sub>Developed by Ertebat Gostaran Ronak Company · Android development by Soheyl Darzi</sub>
 </p>
