@@ -56,15 +56,15 @@ The following screenshots provide a visual overview of the published application
 ### Android TV
 
 <p align="center">
-  <img src="screenshots/tv/tv-home.png" width="400" alt="RonakFilm Android TV home"/>
-  <img src="screenshots/tv/tv-details.png" width="400" alt="RonakFilm Android TV media details"/>
+  <img src="screenshots/tv/tv-home.jpg" width="400" alt="RonakFilm Android TV home"/>
+  <img src="screenshots/tv/tv-details.jpg" width="400" alt="RonakFilm Android TV media details"/>
 </p>
 <p align="center">
-  <img src="screenshots/tv/tv-episodes.png" width="400" alt="RonakFilm Android TV episodes"/>
-  <img src="screenshots/tv/tv-categories.png" width="400" alt="RonakFilm Android TV categories"/>
+  <img src="screenshots/tv/tv-episodes.jpg" width="400" alt="RonakFilm Android TV episodes"/>
+  <img src="screenshots/tv/tv-categories.jpg" width="400" alt="RonakFilm Android TV categories"/>
 </p>
 <p align="center">
-  <img src="screenshots/tv/tv-search.png" width="400" alt="RonakFilm Android TV search"/>
+  <img src="screenshots/tv/tv-search.jpg" width="400" alt="RonakFilm Android TV search"/>
 </p>
 
 ## Main capabilities
