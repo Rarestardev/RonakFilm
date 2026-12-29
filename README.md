@@ -54,10 +54,24 @@ This repository is a **public portfolio and project overview**. The production s
 - **Product:** RonakFilm
 - **Category:** Video on Demand (VOD) / Media Streaming
 - **Platforms:** Android Mobile and Android TV
+- **Latest versions:** Android 2.4.0 and Android TV 1.3.0
 - **Distribution:** Cafe Bazaar and Myket for mobile; Cafe Bazaar for Android TV; Netstore coming soon
 - **Website:** [ronakfilm.com](https://ronakfilm.com)
 - **Product company:** Ertebat Gostaran Ronak Company
 - **Source availability:** Private company repository; not included in this GitHub project
+
+## What's new in 2.4.0
+
+Android 2.4.0 and Android TV 1.3.0, released 2026-12-29. Full notes are in the [changelog](CHANGELOG.md).
+
+- Trailer feed with likes, comments, and add to list: **Ronak Reels** on mobile and **Namagard** on Android TV, with QR sharing.
+- Picture-in-Picture playback in a small floating window on mobile.
+- Batch download of series episodes, with pause and resume for all downloads.
+- Voice search on mobile, and on supported Android TV devices.
+- Mouse and keyboard support on mobile and Android TV.
+- Selectable animated kids themes while child lock is on.
+- Missions, rewards, and a user watch-stats page on mobile.
+- Countdown until new movies and episodes are released.
 
 ## Screenshots
 
@@ -97,22 +111,32 @@ The following screenshots provide a visual overview of the published application
 - Video quality selection, including automatic quality and available resolutions.
 - Audio-track and subtitle selection and customization.
 - Playback continuity features such as next-episode playback and skip-intro/credits experiences.
+- Picture-in-Picture playback in a small floating window on mobile.
+- Trailer feed: Ronak Reels on mobile and Namagard on Android TV, with likes, comments, and add to list.
+- Offline downloads, including batch download of series episodes on mobile.
 - Playback and network-state handling designed for real-world streaming conditions.
 
 ### Discovery and user experience
 - Content discovery, search, and filtering.
+- Voice search on mobile, and on supported Android TV devices.
 - Dedicated experiences for Android phones and Android TV.
 - Remote-control and D-pad-friendly navigation on TV.
+- Mouse and keyboard support on mobile and Android TV.
+- Home-page slider with support for custom links.
+- Countdown until new movies and episodes are released.
 - Compose-based interfaces with Material Design components.
 - Notifications and user engagement features.
 
 ### Personalization and family experience
 - Dedicated Kids experiences for mobile and TV.
 - Child-oriented content access and parental-control related features.
+- Selectable animated kids themes while child lock is on, with additional restrictions.
 - Watch-related tools and personalized content interactions.
+- User watch-stats page in the mobile profile.
 
 ### Engagement and monetization
 - Rewards and coin-related experiences.
+- Missions and rewards, including a daily reward on mobile.
 - In-app purchase integrations for supported distribution channels.
 - Advertising integration where enabled by the product configuration.
 
